@@ -1,0 +1,16 @@
+@page "/"
+@inject HttpClient Http
+
+<h3>Monitoramento Agrícola</h3>
+
+<canvas id="myChart" width="400" height="200"></canvas>
+
+@code {
+    private SensorData[] sensorData;
+
+    protected override async Task OnInitializedAsync()
+    {
+        sensorData = await Http.GetFromJsonAsync<SensorData[]>("http://localhost:5000/api/sensor");
+        // Lógica para renderizar gráfico (usando JSInterop)
+    }
+}

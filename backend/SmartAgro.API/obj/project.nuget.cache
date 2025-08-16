@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "V5rxzoG4acY=",
+  "success": true,
+  "projectFilePath": "D:\\projetos Visual Studio\\SmartAgroTocantins\\smart-agro-tocantins\\backend\\SmartAgro.API\\SmartAgro.API.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Linhares\\.nuget\\packages\\microsoft.aspnetcore.openapi\\9.0.8\\microsoft.aspnetcore.openapi.9.0.8.nupkg.sha512",
+    "C:\\Users\\Linhares\\.nuget\\packages\\microsoft.openapi\\1.6.17\\microsoft.openapi.1.6.17.nupkg.sha512"
+  ],
+  "logs": []
+}
